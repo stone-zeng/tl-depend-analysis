@@ -658,13 +658,6 @@
     "tl_depend": []
   },
   {
-    "name": "aguplus",
-    "depend": [
-      "latex"
-    ],
-    "tl_depend": []
-  },
-  {
     "name": "aiaa",
     "depend": [
       "cite",
@@ -982,7 +975,9 @@
     "name": "altsubsup",
     "depend": [
       "amsmath",
-      "spbmark"
+      "spbmark",
+      "tcolorbox",
+      "xcolor"
     ],
     "tl_depend": []
   },
@@ -3048,6 +3043,14 @@
       "graphicx-psmin",
       "latex",
       "psnfss",
+      "tools"
+    ],
+    "tl_depend": []
+  },
+  {
+    "name": "beamer-lzu",
+    "depend": [
+      "pgf",
       "tools"
     ],
     "tl_depend": []
@@ -5254,6 +5257,33 @@
     "tl_depend": []
   },
   {
+    "name": "bookaspro",
+    "depend": [
+      "bookmark",
+      "caption",
+      "csquotes",
+      "emptypage",
+      "fancyhdr",
+      "float",
+      "fontspec",
+      "geometry",
+      "graphics",
+      "hyperref",
+      "iftex",
+      "latex",
+      "microtype",
+      "pgf",
+      "placeins",
+      "setspace",
+      "tex-gyre",
+      "titlesec",
+      "tools",
+      "wrapfig",
+      "xcolor"
+    ],
+    "tl_depend": []
+  },
+  {
     "name": "bookbangla",
     "depend": [
       "amscls",
@@ -5954,6 +5984,14 @@
     "tl_depend": [
       "cachepic.ARCH"
     ]
+  },
+  {
+    "name": "cadcube",
+    "depend": [
+      "pgf",
+      "xcolor"
+    ],
+    "tl_depend": []
   },
   {
     "name": "cahierprof",
@@ -7955,6 +7993,14 @@
     "tl_depend": []
   },
   {
+    "name": "codehighlight",
+    "depend": [
+      "pkginfograb",
+      "tokglobalstack"
+    ],
+    "tl_depend": []
+  },
+  {
     "name": "codemwe",
     "depend": [
       "fancyvrb",
@@ -7974,6 +8020,13 @@
     "name": "codesection",
     "depend": [
       "etoolbox"
+    ],
+    "tl_depend": []
+  },
+  {
+    "name": "codeverbatim",
+    "depend": [
+      "pkginfograb"
     ],
     "tl_depend": []
   },
@@ -8357,6 +8410,7 @@
       "texdoc",
       "texdoctk",
       "texfot",
+      "texlive-pkgassist",
       "texlive-scripts-extra",
       "texliveonfly",
       "texloganalyser",
@@ -8668,6 +8722,7 @@
       "lydtype",
       "magra",
       "marcellus",
+      "margazhi",
       "mathabx",
       "mathabx-type1",
       "mathbb-one",
@@ -8792,6 +8847,7 @@
       "uppunctlm",
       "urwchancal",
       "venturisadf",
+      "vicentino",
       "wsuipa",
       "xcharter",
       "xcharter-math",
@@ -8910,6 +8966,7 @@
       "combgames-tikz",
       "crossword",
       "crosswrd",
+      "cubedraw",
       "customdice",
       "egameps",
       "eigo",
@@ -10032,6 +10089,7 @@
       "boites",
       "bold-extra",
       "book-of-common-prayer",
+      "bookaspro",
       "bookcover",
       "bookest",
       "booklet",
@@ -10135,9 +10193,11 @@
       "codedescribe",
       "codedoc",
       "codehigh",
+      "codehighlight",
       "codemwe",
       "codepage",
       "codesection",
+      "codeverbatim",
       "collcell",
       "collectbox",
       "collection-latexrecommended",
@@ -10867,6 +10927,7 @@
       "mdframed",
       "media4svg",
       "media9",
+      "media9nf",
       "medstarbeamer",
       "meetingmins",
       "memoize-ext",
@@ -11460,6 +11521,7 @@
       "totpages",
       "traffic-light-protocol",
       "tramlines",
+      "transcript",
       "translations",
       "transparent",
       "treesvr",
@@ -11795,6 +11857,7 @@
       "luatextra",
       "luatikz",
       "luatruthtable",
+      "luatufte",
       "luavlna",
       "luaxml",
       "lutabulartools",
@@ -12004,6 +12067,7 @@
       "karnaughmap",
       "kbordermatrix",
       "keytheorems",
+      "kleinbottle",
       "kvmap",
       "lc-visualizer",
       "leanify",
@@ -12328,6 +12392,7 @@
       "byo-twemojis",
       "byrne",
       "cachepic",
+      "cadcube",
       "callout-itembox",
       "callouts",
       "callouts-box",
@@ -12403,6 +12468,7 @@
       "kinematikz",
       "knitting",
       "knittingpattern",
+      "kolam-tikz",
       "ladder",
       "lapdf",
       "latex-make",
@@ -12501,6 +12567,7 @@
       "sneaker",
       "spath3",
       "spectralsequences",
+      "stickyflow",
       "strands",
       "sunpath",
       "svg-animate",
@@ -12905,7 +12972,6 @@
       "adfathesis",
       "aeskwadraat",
       "afthesis",
-      "aguplus",
       "aiaa",
       "amnestyreport",
       "anonymous-acm",
@@ -12926,6 +12992,7 @@
       "bangorexam",
       "bath-bst",
       "beamer-fuberlin",
+      "beamer-lzu",
       "beamer-verona",
       "beilstein",
       "bfh-ci",
@@ -14942,6 +15009,13 @@
     ]
   },
   {
+    "name": "cubedraw",
+    "depend": [
+      "pgf"
+    ],
+    "tl_depend": []
+  },
+  {
     "name": "cuisine",
     "depend": [
       "units"
@@ -15941,6 +16015,7 @@
       "koma-script",
       "l3kernel",
       "l3packages",
+      "luacolor",
       "marginalia",
       "microtype",
       "mwe",
@@ -20101,6 +20176,7 @@
     "name": "fhj-script",
     "depend": [
       "etoolbox",
+      "graphics",
       "hyperref",
       "koma-script",
       "latex",
@@ -27556,6 +27632,15 @@
     "tl_depend": []
   },
   {
+    "name": "kleinbottle",
+    "depend": [
+      "graphics",
+      "pgf",
+      "xcolor"
+    ],
+    "tl_depend": []
+  },
+  {
     "name": "kluwer",
     "depend": [
       "amsfonts",
@@ -27617,6 +27702,13 @@
   {
     "name": "knuth-pdf",
     "depend": [],
+    "tl_depend": []
+  },
+  {
+    "name": "kolam-tikz",
+    "depend": [
+      "pgf"
+    ],
     "tl_depend": []
   },
   {
@@ -29546,7 +29638,9 @@
   },
   {
     "name": "lisnoti",
-    "depend": [],
+    "depend": [
+      "fontspec"
+    ],
     "tl_depend": []
   },
   {
@@ -31047,6 +31141,25 @@
     "tl_depend": []
   },
   {
+    "name": "luatufte",
+    "depend": [
+      "biblatex",
+      "caption",
+      "framed",
+      "hyperref",
+      "idxlayout",
+      "koma-script",
+      "marginnote",
+      "microtype",
+      "placeins",
+      "ragged2e",
+      "tex-gyre-math",
+      "unicode-math",
+      "xcolor"
+    ],
+    "tl_depend": []
+  },
+  {
     "name": "luavlna",
     "depend": [],
     "tl_depend": []
@@ -31624,6 +31737,14 @@
       "latex",
       "mweights",
       "xkeyval"
+    ],
+    "tl_depend": []
+  },
+  {
+    "name": "margazhi",
+    "depend": [
+      "graphics",
+      "kolam-tikz"
     ],
     "tl_depend": []
   },
@@ -32206,6 +32327,14 @@
     "depend": [
       "ocgx2",
       "pgf"
+    ],
+    "tl_depend": []
+  },
+  {
+    "name": "media9nf",
+    "depend": [
+      "graphics",
+      "media9"
     ],
     "tl_depend": []
   },
@@ -38193,7 +38322,13 @@
   },
   {
     "name": "physunits",
-    "depend": [],
+    "depend": [
+      "amsmath",
+      "graphics",
+      "iftex",
+      "l3packages",
+      "unicode-math"
+    ],
     "tl_depend": []
   },
   {
@@ -42808,9 +42943,9 @@
       "etoc",
       "etoolbox",
       "fancyvrb",
+      "fira",
       "geometry",
       "hypdoc",
-      "inconsolata",
       "l3packages",
       "latex",
       "listings",
@@ -46009,6 +46144,15 @@
     "tl_depend": []
   },
   {
+    "name": "stickyflow",
+    "depend": [
+      "graphics",
+      "iftex",
+      "xcolor"
+    ],
+    "tl_depend": []
+  },
+  {
     "name": "stix",
     "depend": [
       "latex"
@@ -47743,6 +47887,13 @@
     "name": "texlive-msg-translations",
     "depend": [],
     "tl_depend": []
+  },
+  {
+    "name": "texlive-pkgassist",
+    "depend": [],
+    "tl_depend": [
+      "texlive-pkgassist.ARCH"
+    ]
   },
   {
     "name": "texlive-pl",
@@ -49658,7 +49809,6 @@
       "graphics",
       "hologo",
       "hyperref",
-      "kvoptions",
       "lastpage",
       "latex",
       "listings",
@@ -49666,6 +49816,7 @@
       "multirow",
       "nameref",
       "newtx",
+      "pdfmanagement",
       "pgf",
       "setspace",
       "siunitx",
@@ -49838,6 +49989,13 @@
     "name": "tramlines",
     "depend": [
       "booktabs"
+    ],
+    "tl_depend": []
+  },
+  {
+    "name": "transcript",
+    "depend": [
+      "marginnote"
     ],
     "tl_depend": []
   },
@@ -51375,10 +51533,12 @@
     "depend": [
       "babelbidi",
       "fontspec",
+      "graphics",
       "iftex",
       "l3packages",
       "latex",
       "listings",
+      "tools",
       "xkeyval"
     ],
     "tl_depend": []
@@ -52287,6 +52447,11 @@
     "depend": [
       "carlisle"
     ],
+    "tl_depend": []
+  },
+  {
+    "name": "vicentino",
+    "depend": [],
     "tl_depend": []
   },
   {
