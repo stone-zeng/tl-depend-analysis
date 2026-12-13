@@ -1832,11 +1832,11 @@
       "kvoptions",
       "latex",
       "lineno",
-      "luatexja",
       "mathtools",
       "natbib",
       "newtx",
       "sttools",
+      "tex-gyre",
       "textcase",
       "tools",
       "unicode-math",
@@ -3087,7 +3087,8 @@
     "depend": [
       "etoolbox",
       "pgf",
-      "pgfopts"
+      "pgfopts",
+      "xcolor"
     ],
     "tl_depend": []
   },
@@ -3226,6 +3227,17 @@
       "graphics",
       "tools",
       "xcolor"
+    ],
+    "tl_depend": []
+  },
+  {
+    "name": "beamertheme-cityscape",
+    "depend": [
+      "jknapltx",
+      "listings",
+      "mathtools",
+      "pgf",
+      "tcolorbox"
     ],
     "tl_depend": []
   },
@@ -3468,6 +3480,7 @@
   {
     "name": "beamertheme-westlake",
     "depend": [
+      "caption",
       "pgf",
       "ragged2e"
     ],
@@ -5996,12 +6009,8 @@
   {
     "name": "cahierprof",
     "depend": [
-      "latex",
-      "listofitems",
-      "microtype",
       "nicematrix",
-      "pgf",
-      "xstring"
+      "pgf"
     ],
     "tl_depend": []
   },
@@ -8796,6 +8805,7 @@
       "roboto",
       "romandeadf",
       "rosario",
+      "rosmaryn-esoteric",
       "rsfso",
       "ruscap",
       "sansmathaccent",
@@ -8846,6 +8856,7 @@
       "universalis",
       "uppunctlm",
       "urwchancal",
+      "vazirmatn",
       "venturisadf",
       "vicentino",
       "wsuipa",
@@ -9778,6 +9789,7 @@
       "latino-sine-flexione",
       "lshort-thai",
       "lshort-vietnamese",
+      "luasinhala",
       "malagasy-numberwords",
       "marathi",
       "ntheorem-vn",
@@ -10033,6 +10045,7 @@
       "beamersubframe",
       "beamertheme-arguelles",
       "beamertheme-bilkent-econ",
+      "beamertheme-cityscape",
       "beamertheme-cleaneasy",
       "beamertheme-csh",
       "beamertheme-cuerna",
@@ -11014,6 +11027,7 @@
       "na-list",
       "nag",
       "nameauth",
+      "namedoverlays",
       "namespc",
       "ncclatex",
       "ncctools",
@@ -11169,6 +11183,7 @@
       "plates",
       "plweb",
       "pmboxdraw",
+      "podium",
       "polynom",
       "polynomial",
       "polytable",
@@ -11628,6 +11643,7 @@
       "xcpdftips",
       "xdoc",
       "xellipsis",
+      "xeroemoji",
       "xfakebold",
       "xfor",
       "xhfill",
@@ -11643,7 +11659,6 @@
       "xmpincl",
       "xnewcommand",
       "xoptarg",
-      "xpatch",
       "xpeek",
       "xpeekahead",
       "xprintlen",
@@ -11754,6 +11769,7 @@
       "xfrac",
       "xkeyval",
       "xltxtra",
+      "xpatch",
       "xunicode"
     ]
   },
@@ -11848,6 +11864,7 @@
       "luaquotes",
       "luarandom",
       "luaset",
+      "luastats",
       "luatagging",
       "luatbls",
       "luatex-type-definitions",
@@ -11875,6 +11892,7 @@
       "parstat",
       "pdfarticle",
       "pdfextra",
+      "pdfua-letter",
       "penlight",
       "penlightplus",
       "piton",
@@ -12091,6 +12109,7 @@
       "math-shorthandz",
       "mathcommand",
       "mathcomp",
+      "mathdraw",
       "mathfixs",
       "mathformule",
       "mathlig",
@@ -13020,6 +13039,7 @@
       "cleanthesis",
       "cmpj",
       "collection-latex",
+      "comicdesign",
       "confproc",
       "contract",
       "cqjtuthesis",
@@ -13097,6 +13117,7 @@
       "imac",
       "imtekda",
       "inkpaper",
+      "instituto-federal-logomaker",
       "iodhbwm",
       "iptconf",
       "iscram",
@@ -13625,6 +13646,20 @@
       "fontspec",
       "iftex",
       "xkeyval"
+    ],
+    "tl_depend": []
+  },
+  {
+    "name": "comicdesign",
+    "depend": [
+      "contour",
+      "geometry",
+      "iftex",
+      "kvoptions",
+      "latex",
+      "lm",
+      "pgf",
+      "varwidth"
     ],
     "tl_depend": []
   },
@@ -17322,9 +17357,9 @@
       "l3kernel",
       "l3packages",
       "libertinus-fonts",
-      "pdfpages",
       "pgf",
       "titlesec",
+      "ulem",
       "unicode-math",
       "xcolor",
       "xecjk",
@@ -26173,7 +26208,9 @@
   {
     "name": "inlinegraphicx",
     "depend": [
-      "graphics"
+      "graphics",
+      "l3experimental",
+      "xcolor"
     ],
     "tl_depend": []
   },
@@ -26243,6 +26280,16 @@
     "tl_depend": [
       "installfont.ARCH"
     ]
+  },
+  {
+    "name": "instituto-federal-logomaker",
+    "depend": [
+      "fontspec",
+      "iftex",
+      "opensans",
+      "pgf"
+    ],
+    "tl_depend": []
   },
   {
     "name": "intcalc",
@@ -26664,12 +26711,14 @@
       "footmisc",
       "geometry",
       "graphics",
+      "hyperref",
       "iftex",
       "latex",
       "lm",
       "microtype",
       "newtx",
       "newtxtt",
+      "preprint",
       "siunitx",
       "sttools",
       "tex-gyre",
@@ -26678,7 +26727,32 @@
       "url",
       "xcolor"
     ],
-    "tl_depend": []
+    "tl_depend": [
+      "amsmath",
+      "booktabs",
+      "caption",
+      "cite",
+      "csquotes",
+      "enumitem",
+      "etoolbox",
+      "footmisc",
+      "geometry",
+      "graphics",
+      "hyperref",
+      "iftex",
+      "lm",
+      "microtype",
+      "newtx",
+      "newtxtt",
+      "preprint",
+      "siunitx",
+      "sttools",
+      "tex-gyre",
+      "tex-gyre",
+      "tex-gyre-math",
+      "unicode-math",
+      "url"
+    ]
   },
   {
     "name": "jadetex",
@@ -27512,15 +27586,20 @@
   {
     "name": "keytheorems",
     "depend": [
-      "aliascnt",
       "amscls",
       "amsmath",
       "refcount",
+      "rerunfilecheck",
       "tcolorbox",
       "thmtools",
       "translations"
     ],
-    "tl_depend": []
+    "tl_depend": [
+      "amscls",
+      "refcount",
+      "rerunfilecheck",
+      "translations"
+    ]
   },
   {
     "name": "keyval2e",
@@ -30969,12 +31048,33 @@
     "tl_depend": []
   },
   {
+    "name": "luasinhala",
+    "depend": [
+      "fontspec",
+      "iftex"
+    ],
+    "tl_depend": []
+  },
+  {
     "name": "luasseq",
     "depend": [
       "latex",
       "pgf",
       "psnfss",
       "tools",
+      "xkeyval"
+    ],
+    "tl_depend": []
+  },
+  {
+    "name": "luastats",
+    "depend": [
+      "amsmath",
+      "float",
+      "luacode",
+      "pgf",
+      "pgfplots",
+      "xcolor",
       "xkeyval"
     ],
     "tl_depend": []
@@ -31144,11 +31244,16 @@
     "name": "luatufte",
     "depend": [
       "biblatex",
+      "bigfoot",
+      "blindtext",
       "caption",
+      "etoc",
       "framed",
+      "hvfloat",
       "hyperref",
       "idxlayout",
       "koma-script",
+      "luacode",
       "marginnote",
       "microtype",
       "placeins",
@@ -31992,6 +32097,13 @@
     "tl_depend": []
   },
   {
+    "name": "mathdraw",
+    "depend": [
+      "xcolor"
+    ],
+    "tl_depend": []
+  },
+  {
     "name": "mathexam",
     "depend": [
       "fancyhdr",
@@ -32403,7 +32515,21 @@
       "tools",
       "xpatch"
     ],
-    "tl_depend": []
+    "tl_depend": [
+      "booktabs",
+      "etoolbox",
+      "gettitlestring",
+      "graphics",
+      "iftex",
+      "infwarerr",
+      "kvoptions",
+      "kvsetkeys",
+      "ltxcmds",
+      "nameref",
+      "refcount",
+      "tools",
+      "xpatch"
+    ]
   },
   {
     "name": "memoirchapterstyles",
@@ -34451,6 +34577,11 @@
     "tl_depend": [
       "l3kernel"
     ]
+  },
+  {
+    "name": "namedoverlays",
+    "depend": [],
+    "tl_depend": []
   },
   {
     "name": "namedtensor",
@@ -36596,6 +36727,7 @@
       "amsmath",
       "esvect",
       "etoolbox",
+      "luamplib",
       "old-arrows",
       "pgf",
       "pict2e",
@@ -37545,6 +37677,20 @@
       "koma-script",
       "moreverb",
       "pstricks"
+    ],
+    "tl_depend": []
+  },
+  {
+    "name": "pdfua-letter",
+    "depend": [
+      "fontspec",
+      "geometry",
+      "graphics",
+      "hyperref",
+      "iftex",
+      "lastpage",
+      "latex",
+      "xcolor"
     ],
     "tl_depend": []
   },
@@ -38840,6 +38986,13 @@
   {
     "name": "pnas2009",
     "depend": [],
+    "tl_depend": []
+  },
+  {
+    "name": "podium",
+    "depend": [
+      "iftex"
+    ],
     "tl_depend": []
   },
   {
@@ -42599,6 +42752,13 @@
       "iftex",
       "kvoptions",
       "mweights"
+    ],
+    "tl_depend": []
+  },
+  {
+    "name": "rosmaryn-esoteric",
+    "depend": [
+      "fontspec"
     ],
     "tl_depend": []
   },
@@ -52255,6 +52415,11 @@
     "tl_depend": []
   },
   {
+    "name": "vazirmatn",
+    "depend": [],
+    "tl_depend": []
+  },
+  {
     "name": "vcell",
     "depend": [],
     "tl_depend": []
@@ -53403,6 +53568,13 @@
       "xcolor",
       "xepersian",
       "zref"
+    ],
+    "tl_depend": []
+  },
+  {
+    "name": "xeroemoji",
+    "depend": [
+      "graphics"
     ],
     "tl_depend": []
   },
