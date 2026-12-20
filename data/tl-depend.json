@@ -6411,9 +6411,7 @@
   },
   {
     "name": "ccicons",
-    "depend": [
-      "xkeyval"
-    ],
+    "depend": [],
     "tl_depend": []
   },
   {
@@ -8586,7 +8584,6 @@
       "dantelogo",
       "dejavu",
       "dejavu-otf",
-      "devicon",
       "dice",
       "dictsym",
       "dingbat",
@@ -8785,6 +8782,7 @@
       "phonetic",
       "phosphoricons",
       "pigpen",
+      "piuma",
       "pl46-fonts",
       "playfair",
       "plex",
@@ -8855,6 +8853,7 @@
       "universa",
       "universalis",
       "uppunctlm",
+      "uprightpi",
       "urwchancal",
       "vazirmatn",
       "venturisadf",
@@ -9169,7 +9168,6 @@
       "cns",
       "collection-langcjk",
       "exam-zh",
-      "fandol",
       "fandol-braille",
       "fduthesis",
       "gbt9704",
@@ -9195,6 +9193,7 @@
       "xjyutping",
       "xpinyin",
       "xtuthesis",
+      "yinshui",
       "zhlineskip",
       "zhlipsum",
       "zhmetrics",
@@ -9666,6 +9665,7 @@
       "ifptex",
       "ifxptex",
       "ipaex",
+      "jacellmid",
       "japanese-mathformulas",
       "japanese-otf",
       "jieeetran",
@@ -10672,6 +10672,7 @@
       "graphicscache",
       "graphicx-psmin",
       "graphicxbox",
+      "graphicxpdf",
       "graphpaper",
       "gratzer-color-scheme",
       "grayhints",
@@ -11814,12 +11815,14 @@
       "kksymbols",
       "ligtype",
       "linebreaker",
+      "lltgetpos",
       "longmath",
       "lparse",
       "lt3luabridge",
       "lua-calendrica",
       "lua-font-config",
       "lua-list-hyphen",
+      "lua-otf-translit",
       "lua-placeholders",
       "lua-tinyyaml",
       "lua-typo",
@@ -12035,6 +12038,7 @@
       "euclideangeometry",
       "extarrows",
       "extpfeil",
+      "factpin",
       "faktor",
       "fascicules",
       "fddiagram",
@@ -12089,6 +12093,7 @@
       "kvmap",
       "lc-visualizer",
       "leanify",
+      "leanref",
       "letterswitharrows",
       "lie-hasse",
       "linearregression",
@@ -15018,6 +15023,7 @@
       "xkeyval",
       "xpinyin",
       "xunicode",
+      "yinshui",
       "zhmetrics",
       "zhmetrics-uptex",
       "zhnumber"
@@ -16017,13 +16023,6 @@
       "tools",
       "unicode-math",
       "xcolor"
-    ],
-    "tl_depend": []
-  },
-  {
-    "name": "devicon",
-    "depend": [
-      "fontspec"
     ],
     "tl_depend": []
   },
@@ -19559,6 +19558,13 @@
     "tl_depend": []
   },
   {
+    "name": "factpin",
+    "depend": [
+      "siunitx"
+    ],
+    "tl_depend": []
+  },
+  {
     "name": "factura",
     "depend": [
       "anyfontsize",
@@ -19773,11 +19779,6 @@
       "pstricks",
       "xcolor"
     ],
-    "tl_depend": []
-  },
-  {
-    "name": "fandol",
-    "depend": [],
     "tl_depend": []
   },
   {
@@ -22798,6 +22799,11 @@
   },
   {
     "name": "graphicxbox",
+    "depend": [],
+    "tl_depend": []
+  },
+  {
+    "name": "graphicxpdf",
     "depend": [],
     "tl_depend": []
   },
@@ -26698,6 +26704,14 @@
     "tl_depend": []
   },
   {
+    "name": "jacellmid",
+    "depend": [
+      "luatexja",
+      "tools"
+    ],
+    "tl_depend": []
+  },
+  {
     "name": "jacow",
     "depend": [
       "amsmath",
@@ -28992,6 +29006,11 @@
     "tl_depend": []
   },
   {
+    "name": "leanref",
+    "depend": [],
+    "tl_depend": []
+  },
+  {
     "name": "lebhart",
     "depend": [
       "amsfonts",
@@ -29874,6 +29893,14 @@
     "tl_depend": []
   },
   {
+    "name": "lltgetpos",
+    "depend": [
+      "infwarerr",
+      "lualibs"
+    ],
+    "tl_depend": []
+  },
+  {
     "name": "lm",
     "depend": [],
     "tl_depend": []
@@ -30509,6 +30536,7 @@
   {
     "name": "lua-font-config",
     "depend": [
+      "babel",
       "l3kernel",
       "lua-unicode-math",
       "svn-prov"
@@ -30518,6 +30546,14 @@
   {
     "name": "lua-list-hyphen",
     "depend": [],
+    "tl_depend": []
+  },
+  {
+    "name": "lua-otf-translit",
+    "depend": [
+      "fontspec",
+      "iftex"
+    ],
     "tl_depend": []
   },
   {
@@ -33688,8 +33724,7 @@
   {
     "name": "modroman",
     "depend": [
-      "etoolbox",
-      "latex"
+      "etoolbox"
     ],
     "tl_depend": []
   },
@@ -38596,6 +38631,16 @@
     "name": "pittetd",
     "depend": [
       "hyperref"
+    ],
+    "tl_depend": []
+  },
+  {
+    "name": "piuma",
+    "depend": [
+      "amsmath",
+      "fontspec",
+      "iftex",
+      "unicode-math"
     ],
     "tl_depend": []
   },
@@ -44153,6 +44198,7 @@
       "sidenotesplus",
       "siunitx",
       "tcolorbox",
+      "tools",
       "translations",
       "unicode-math",
       "xcolor"
@@ -47054,10 +47100,7 @@
   {
     "name": "tablefootnote",
     "depend": [
-      "etoolbox",
-      "letltxmacro",
-      "ltxcmds",
-      "xifthen"
+      "ltxcmds"
     ],
     "tl_depend": []
   },
@@ -47267,7 +47310,6 @@
     "name": "tagpdf",
     "depend": [
       "etoolbox",
-      "latex-lab",
       "xpatch"
     ],
     "tl_depend": []
@@ -51789,7 +51831,6 @@
       "amsfonts",
       "babel",
       "beamer",
-      "beamerposter",
       "biblatex",
       "booktabs",
       "caption",
@@ -51801,21 +51842,23 @@
       "dejavu",
       "draftwatermark",
       "enumitem",
-      "etoolbox",
       "fancyhdr",
       "fontspec",
       "footmisc",
       "geometry",
       "graphics",
       "hyperref",
+      "iftex",
       "isodate",
       "koma-script",
       "lastpage",
       "latex",
+      "ltx-talk",
       "microtype",
       "multirow",
       "pdfpages",
       "pdfx",
+      "pgf",
       "polyglossia",
       "prettyref",
       "psnfss",
@@ -52047,6 +52090,13 @@
     "name": "upquote",
     "depend": [
       "latex"
+    ],
+    "tl_depend": []
+  },
+  {
+    "name": "uprightpi",
+    "depend": [
+      "iftex"
     ],
     "tl_depend": []
   },
@@ -53472,7 +53522,8 @@
       "ctex",
       "fontspec",
       "l3kernel",
-      "l3packages"
+      "l3packages",
+      "yinshui"
     ]
   },
   {
@@ -54544,6 +54595,11 @@
   },
   {
     "name": "yinit-otf",
+    "depend": [],
+    "tl_depend": []
+  },
+  {
+    "name": "yinshui",
     "depend": [],
     "tl_depend": []
   },
