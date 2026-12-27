@@ -861,7 +861,12 @@
       "totcount",
       "varwidth"
     ],
-    "tl_depend": []
+    "tl_depend": [
+      "fifo-stack",
+      "tabto-ltx",
+      "tikzmark",
+      "totcount"
+    ]
   },
   {
     "name": "algxpar",
@@ -1139,7 +1144,10 @@
       "tools",
       "zref"
     ],
-    "tl_depend": []
+    "tl_depend": [
+      "media9",
+      "ocgx2"
+    ]
   },
   {
     "name": "animategif",
@@ -3419,6 +3427,21 @@
     ]
   },
   {
+    "name": "beamertheme-saiku",
+    "depend": [
+      "beamer",
+      "kkluaverb",
+      "luatexja",
+      "luwa-ul",
+      "pgf",
+      "pgfplots",
+      "tabularray",
+      "tcolorbox",
+      "unicode-math"
+    ],
+    "tl_depend": []
+  },
+  {
     "name": "beamertheme-saintpetersburg",
     "depend": [
       "fira",
@@ -4803,7 +4826,9 @@
       "etex-pkg",
       "ncctools"
     ],
-    "tl_depend": []
+    "tl_depend": [
+      "ncctools"
+    ]
   },
   {
     "name": "bigintcalc",
@@ -6819,7 +6844,11 @@
       "psfrag",
       "translations"
     ],
-    "tl_depend": []
+    "tl_depend": [
+      "chemgreek",
+      "psfrag",
+      "translations"
+    ]
   },
   {
     "name": "chemobabel",
@@ -8727,6 +8756,7 @@
       "ly1",
       "lydtype",
       "magra",
+      "maplemono-otf",
       "marcellus",
       "margazhi",
       "mathabx",
@@ -8998,6 +9028,7 @@
       "magicthegathering",
       "mahjong",
       "mahjonggame",
+      "mahjongkit",
       "mathador",
       "maze",
       "multi-sudoku",
@@ -10063,6 +10094,7 @@
       "beamertheme-phnompenh",
       "beamertheme-pure-minimalistic",
       "beamertheme-rainbow",
+      "beamertheme-saiku",
       "beamertheme-saintpetersburg",
       "beamertheme-simpledarkblue",
       "beamertheme-simpleplus",
@@ -10402,6 +10434,7 @@
       "ducksay",
       "duckuments",
       "dvdcoll",
+      "dvisirule",
       "dynamicnumber",
       "dynblocks",
       "ean13isbn",
@@ -10455,6 +10488,7 @@
       "enumitem",
       "enumitem-zref",
       "enumsub",
+      "enumtable",
       "envbig",
       "envelope-letter",
       "enverb",
@@ -10630,6 +10664,7 @@
       "gensymb",
       "getfiledate",
       "getitems",
+      "getitems3",
       "gindex",
       "ginpenc",
       "gitfile-info",
@@ -11588,6 +11623,7 @@
       "variablelm",
       "varindex",
       "varsfromjobname",
+      "varvar",
       "varwidth",
       "vcell",
       "vdmlisting",
@@ -11636,6 +11672,7 @@
       "xargs",
       "xassoccnt",
       "xbmks",
+      "xcm-unicode",
       "xcntperchap",
       "xcolor-material",
       "xcolor-solarized",
@@ -12042,6 +12079,7 @@
       "faktor",
       "fascicules",
       "fddiagram",
+      "feynmangraphz",
       "fitch",
       "fits-astro",
       "fixdif",
@@ -12264,6 +12302,8 @@
       "thmbox",
       "thmtools",
       "tikz-chemlab",
+      "tikz-feynhand",
+      "tikz-feynman",
       "tikz-tensor-networks",
       "tikzphysics",
       "tiscreen",
@@ -12613,8 +12653,6 @@
       "tikz-dependency",
       "tikz-dimline",
       "tikz-ext",
-      "tikz-feynhand",
-      "tikz-feynman",
       "tikz-imagelabels",
       "tikz-inet",
       "tikz-kalender",
@@ -17055,6 +17093,13 @@
     "tl_depend": []
   },
   {
+    "name": "dvisirule",
+    "depend": [],
+    "tl_depend": [
+      "dvisirule.ARCH"
+    ]
+  },
+  {
     "name": "dvisvgm",
     "depend": [],
     "tl_depend": [
@@ -18374,6 +18419,14 @@
       "enumitem",
       "etoolbox",
       "l3packages",
+      "tools"
+    ],
+    "tl_depend": []
+  },
+  {
+    "name": "enumtable",
+    "depend": [
+      "booktabs",
       "tools"
     ],
     "tl_depend": []
@@ -20143,6 +20196,11 @@
   },
   {
     "name": "feyn",
+    "depend": [],
+    "tl_depend": []
+  },
+  {
+    "name": "feynmangraphz",
     "depend": [],
     "tl_depend": []
   },
@@ -22006,6 +22064,11 @@
       "environ",
       "trimspaces"
     ],
+    "tl_depend": []
+  },
+  {
+    "name": "getitems3",
+    "depend": [],
     "tl_depend": []
   },
   {
@@ -30539,6 +30602,7 @@
       "babel",
       "l3kernel",
       "lua-unicode-math",
+      "lualibs",
       "svn-prov"
     ],
     "tl_depend": []
@@ -31620,6 +31684,19 @@
     "tl_depend": []
   },
   {
+    "name": "mahjongkit",
+    "depend": [
+      "amsfonts",
+      "graphbox",
+      "l3kernel",
+      "l3packages",
+      "stackengine",
+      "tools",
+      "xcolor"
+    ],
+    "tl_depend": []
+  },
+  {
     "name": "mailing",
     "depend": [],
     "tl_depend": []
@@ -31854,6 +31931,14 @@
     "name": "manyind",
     "depend": [
       "latex"
+    ],
+    "tl_depend": []
+  },
+  {
+    "name": "maplemono-otf",
+    "depend": [
+      "fontspec",
+      "iftex"
     ],
     "tl_depend": []
   },
@@ -32545,6 +32630,8 @@
     "name": "memoir",
     "depend": [
       "booktabs",
+      "changepage",
+      "ifmtarg",
       "iftex",
       "latex",
       "nameref",
@@ -35394,9 +35481,8 @@
   {
     "name": "nl-interval",
     "depend": [
-      "l3packages",
-      "latex",
-      "tkz-fct"
+      "pgf",
+      "tkz-base"
     ],
     "tl_depend": []
   },
@@ -49874,7 +49960,8 @@
     ],
     "tl_depend": [
       "soul",
-      "xcolor"
+      "xcolor",
+      "xkeyval"
     ]
   },
   {
@@ -52445,6 +52532,11 @@
     "tl_depend": []
   },
   {
+    "name": "varvar",
+    "depend": [],
+    "tl_depend": []
+  },
+  {
     "name": "varwidth",
     "depend": [],
     "tl_depend": []
@@ -53330,6 +53422,15 @@
     "name": "xcjk2uni",
     "depend": [
       "l3kernel"
+    ],
+    "tl_depend": []
+  },
+  {
+    "name": "xcm-unicode",
+    "depend": [
+      "fontspec",
+      "iftex",
+      "unicode-math"
     ],
     "tl_depend": []
   },
